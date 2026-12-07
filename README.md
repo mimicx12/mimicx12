@@ -1,9 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img alt="mimicx12 — изучаю разработку: от кода до данных. Python, C++ и PostgreSQL." src="./assets/hero-light.svg" width="100%">
-</picture>
-
 <p align="center">
   <a href="#обо-мне">Обо мне</a> &nbsp; / &nbsp;
   <a href="#инструменты">Инструменты</a> &nbsp; / &nbsp;
