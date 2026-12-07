@@ -13,18 +13,25 @@
 
 ### Обо мне
 
-Привет! Я **mimicx12**. Изучаю Python и C++, работаю с SQL и PostgreSQL.
-Здесь собираю учебные проекты, решения задач и эксперименты — от консольных программ до баз данных.
+Привет! Я **mimicx12**. Изучаю backend-разработку и работаю с Python, C++, SQL и PostgreSQL.
+Здесь собираю учебные проекты, решения задач и эксперименты — от консольных программ и API до баз данных и инфраструктуры.
 
-Мне интересно понимать, как всё устроено: как программа управляет памятью, как связаны данные и как из отдельных функций складывается приложение.
+Мне интересно понимать, как всё устроено: как работают API, базы данных, очереди сообщений, контейнеризация и как из отдельных компонентов складывается полноценное приложение.
 
 ### Инструменты
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
-  <img alt="Изучаю и использую: Python — скрипты; C++ — основы и память; PostgreSQL — данные и запросы; Git — версии и история; FastAPI — первые API." src="./assets/stack-light.svg" width="100%">
+  <img alt="Изучаю и использую: Python, C++, PostgreSQL, Git, FastAPI. Также работаю с SQLAlchemy, Alembic, Pydantic, Redis, Docker, RabbitMQ, MongoDB и сырым SQL." src="./assets/stack-light.svg" width="100%">
 </picture>
+
+### Backend стек
+
+- **Python backend:** FastAPI, Pydantic, SQLAlchemy, Alembic
+- **Базы данных:** PostgreSQL, MongoDB, Redis, сырой SQL
+- **Инфраструктура:** Docker, RabbitMQ
+- **Дополнительно:** изучал основы Golang
 
 ### Проекты
 
@@ -73,8 +80,9 @@
 ### Сейчас изучаю
 
 - **C++:** функции, указатели, ссылки и управление памятью.
-- **PostgreSQL:** связи между таблицами и запросы к данным.
-- **Python и FastAPI:** устройство веб-приложений и первые API.
+- **Backend-разработка:** FastAPI, SQLAlchemy, Alembic, Pydantic и архитектура API.
+- **Инфраструктура и данные:** Docker, Redis, RabbitMQ, PostgreSQL, MongoDB и сырой SQL.
+- **Golang:** продолжаю разбирать основы языка и экосистемы.
 
 ---
 
