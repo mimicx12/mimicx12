@@ -12,14 +12,6 @@
 
 Мне интересно понимать, как всё устроено: как работают API, базы данных, очереди сообщений, контейнеризация и как из отдельных компонентов складывается полноценное приложение.
 
-### Инструменты
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
-  <img alt="Изучаю и использую: Python, C++, PostgreSQL, Git, FastAPI. Также работаю с SQLAlchemy, Alembic, Pydantic, Redis, Docker, RabbitMQ, MongoDB и сырым SQL." src="./assets/stack-light.svg" width="100%">
-</picture>
-
 ### Backend стек
 
 - **Python backend:** FastAPI, Pydantic, SQLAlchemy, Alembic
