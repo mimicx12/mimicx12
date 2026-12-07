@@ -59,6 +59,17 @@
   </tr>
 </table>
 
+### Активность
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mimicx12&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&text_color=9fb3c8&icon_color=79e6c2&ring_color=79e6c2&rank_icon=github" alt="GitHub stats mimicx12">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mimicx12&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=9fb3c8" alt="Top languages mimicx12">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mimicx12&theme=transparent&hide_border=true&ring=79e6c2&fire=79e6c2&currStreakLabel=58a6ff&sideLabels=9fb3c8&dates=9fb3c8&currStreakNum=eff6fa&sideNums=eff6fa" alt="GitHub streak mimicx12">
+</p>
+
 ### Сейчас изучаю
 
 - **C++:** функции, указатели, ссылки и управление памятью.
