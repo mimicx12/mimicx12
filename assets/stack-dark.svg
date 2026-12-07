@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="116" viewBox="0 0 1280 116" role="img" aria-labelledby="title desc">
+  <title id="title">Инструменты: Python, C++, PostgreSQL, Git, FastAPI</title>
+  <desc id="desc">Изучаю и использую Python для скриптов, C++ для основ программирования, PostgreSQL для данных, Git для версий и FastAPI для первых API.</desc>
+<rect x="1" y="1" width="246" height="114" rx="14" fill="#131d27" stroke="#263543"/>
+<rect x="17" y="21" width="44" height="36" rx="8" fill="#162e2c"/>
+<text x="39" y="46" fill="#89bcf3" font-family="&#x27;Cascadia Code&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" font-size="19" font-weight="600" text-anchor="middle">Py</text>
+<text x="74" y="47" fill="#eff6fa" font-family="&#x27;Segoe UI&#x27;, Ubuntu, Arial, sans-serif" font-size="22" font-weight="600">Python</text>
+<text x="18" y="89" fill="#9fb0bf" font-family="&#x27;Segoe UI&#x27;, Ubuntu, Arial, sans-serif" font-size="18" >скрипты</text>
+<rect x="259" y="1" width="246" height="114" rx="14" fill="#131d27" stroke="#263543"/>
+<rect x="275" y="21" width="44" height="36" rx="8" fill="#162e2c"/>
+<text x="297" y="46" fill="#89bcf3" font-family="&#x27;Cascadia Code&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" font-size="19" font-weight="600" text-anchor="middle">++</text>
+<text x="332" y="47" fill="#eff6fa" font-family="&#x27;Segoe UI&#x27;, Ubuntu, Arial, sans-serif" font-size="22" font-weight="600">C++</text>
+<text x="276" y="89" fill="#9fb0bf" font-family="&#x27;Segoe UI&#x27;, Ubuntu, Arial, sans-serif" font-size="18" >основы и память</text>
+<rect x="517" y="1" width="246" height="114" rx="14" fill="#131d27" stroke="#263543"/>
+<rect x="533" y="21" width="44" height="36" rx="8" fill="#162e2c"/>
+<text x="555" y="46" fill="#79e6c2" font-family="&#x27;Cascadia Code&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" font-size="19" font-weight="600" text-anchor="middle">db</text>
+<text x="590" y="47" fill="#eff6fa" font-family="&#x27;Segoe UI&#x27;, Ubuntu, Arial, sans-serif" font-size="22" font-weight="600">PostgreSQL</text>
+<text x="534" y="89" fill="#9fb0bf" font-family="&#x27;Segoe UI&#x27;, Ubuntu, Arial, sans-serif" font-size="18" >данные и запросы</text>
+<rect x="775" y="1" width="246" height="114" rx="14" fill="#131d27" stroke="#263543"/>
+<rect x="791" y="21" width="44" height="36" rx="8" fill="#162e2c"/>
+<text x="813" y="46" fill="#79e6c2" font-family="&#x27;Cascadia Code&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" font-size="19" font-weight="600" text-anchor="middle">git</text>
+<text x="848" y="47" fill="#eff6fa" font-family="&#x27;Segoe UI&#x27;, Ubuntu, Arial, sans-serif" font-size="22" font-weight="600">Git</text>
+<text x="792" y="89" fill="#9fb0bf" font-family="&#x27;Segoe UI&#x27;, Ubuntu, Arial, sans-serif" font-size="18" >версии и история</text>
+<rect x="1033" y="1" width="246" height="114" rx="14" fill="#131d27" stroke="#263543"/>
+<rect x="1049" y="21" width="44" height="36" rx="8" fill="#162e2c"/>
+<text x="1071" y="46" fill="#79e6c2" font-family="&#x27;Cascadia Code&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" font-size="19" font-weight="600" text-anchor="middle">/</text>
+<text x="1106" y="47" fill="#eff6fa" font-family="&#x27;Segoe UI&#x27;, Ubuntu, Arial, sans-serif" font-size="22" font-weight="600">FastAPI</text>
+<text x="1050" y="89" fill="#9fb0bf" font-family="&#x27;Segoe UI&#x27;, Ubuntu, Arial, sans-serif" font-size="18" >первые API</text>
+</svg>

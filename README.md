@@ -1,0 +1,72 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img alt="mimicx12 — изучаю разработку: от кода до данных. Python, C++ и PostgreSQL." src="./assets/hero-light.svg" width="100%">
+</picture>
+
+<p align="center">
+  <a href="#обо-мне">Обо мне</a> &nbsp; / &nbsp;
+  <a href="#инструменты">Инструменты</a> &nbsp; / &nbsp;
+  <a href="#проекты">Проекты</a> &nbsp; / &nbsp;
+  <a href="https://github.com/mimicx12?tab=repositories">Все репозитории ↗</a>
+</p>
+
+### Обо мне
+
+Привет! Я **mimicx12**. Изучаю Python и C++, работаю с SQL и PostgreSQL.
+Здесь собираю учебные проекты, решения задач и эксперименты — от консольных программ до баз данных.
+
+Мне интересно понимать, как всё устроено: как программа управляет памятью, как связаны данные и как из отдельных функций складывается приложение.
+
+### Инструменты
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+  <img alt="Изучаю и использую: Python — скрипты; C++ — основы и память; PostgreSQL — данные и запросы; Git — версии и история; FastAPI — первые API." src="./assets/stack-light.svg" width="100%">
+</picture>
+
+### Проекты
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>01 / ДАННЫЕ</sub>
+      <h3><a href="https://github.com/mimicx12/mylibrary">mylibrary ↗</a></h3>
+      <p>Учебная база библиотеки: авторы, книги, читатели и выдачи. Схема таблиц, тестовые данные и аналитические SQL-запросы.</p>
+      <p><code>PostgreSQL</code> <code>SQL</code> <code>DBeaver</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <sub>02 / КОНСОЛЬНАЯ ИГРА</sub>
+      <h3><a href="https://github.com/mimicx12/hw-01-tic-tac-toe">Крестики-нолики ↗</a></h3>
+      <p>Игра для двух игроков в терминале: игровое поле, проверка ходов, определение победы и ничьей. Задание из курса C++.</p>
+      <p><code>C++</code> <code>CMake</code> <code>учебный форк</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>03 / ОСНОВЫ C++</sub>
+      <h3><a href="https://github.com/mimicx12/hw-04-dynamic-memory">Динамическая память ↗</a></h3>
+      <p>Практика с указателями и массивами: выделение памяти, копирование, объединение и освобождение ресурсов.</p>
+      <p><code>C++</code> <code>указатели</code> <code>учебный форк</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <sub>04 / ПРОЦЕСС</sub>
+      <h3><a href="https://github.com/mimicx12/git-practice">git-practice ↗</a></h3>
+      <p>Небольшой репозиторий для знакомства с Git и практики работы с историей изменений.</p>
+      <p><code>Git</code> <code>GitHub</code> <code>практика</code></p>
+    </td>
+  </tr>
+</table>
+
+### Сейчас изучаю
+
+- **C++:** функции, указатели, ссылки и управление памятью.
+- **PostgreSQL:** связи между таблицами и запросы к данным.
+- **Python и FastAPI:** устройство веб-приложений и первые API.
+
+---
+
+<p align="center">
+  <sub>Пишу. Проверяю. Понимаю. Повторяю.</sub>
+</p>

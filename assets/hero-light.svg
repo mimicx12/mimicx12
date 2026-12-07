@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+  <title id="title">mimicx12 — от кода до данных</title>
+  <desc id="desc">Изучаю разработку. Python, C++ и PostgreSQL. Пишу код, учусь и улучшаю свои проекты.</desc>
+<defs>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#e0e9ed" stroke-width="1"/>
+  </pattern>
+  <radialGradient id="glow" cx="80%" cy="30%" r="75%">
+    <stop offset="0" stop-color="#087b61" stop-opacity=".13"/>
+    <stop offset="1" stop-color="#087b61" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="frame"><rect x="1" y="1" width="1278" height="418" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1280" height="420" fill="#f4f8fa"/>
+<rect x="760" width="520" height="420" fill="url(#grid)"/>
+<rect width="1280" height="420" fill="url(#glow)"/>
+<path d="M56 98 H1224" stroke="#d0dfe5"/>
+<circle cx="65" cy="58" r="5" fill="#087b61"/>
+<text x="83" y="64" fill="#536c7a" font-family="&#x27;Cascadia Code&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" font-size="17" >MIMICX12 / DEVELOPER&#x27;S NOTEBOOK</text>
+<text x="1224" y="64" fill="#536c7a" font-family="&#x27;Cascadia Code&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" font-size="16" text-anchor="end">01 — PROFILE</text>
+<text x="56" y="212" fill="#142b38" font-family="&#x27;Cascadia Code&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" font-size="102" font-weight="700" letter-spacing="-6">mimicx12</text>
+<text x="61" y="265" fill="#536c7a" font-family="&#x27;Segoe UI&#x27;, Ubuntu, Arial, sans-serif" font-size="26" >Изучаю разработку — от кода до данных.</text>
+<rect x="60" y="315" width="118" height="43" rx="10" fill="#e1f3ec" stroke="#d0dfe5"/>
+<text x="119.0" y="343" fill="#087b61" font-family="&#x27;Cascadia Code&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" font-size="19" text-anchor="middle">Python</text>
+<rect x="190" y="315" width="92" height="43" rx="10" fill="#e1f3ec" stroke="#d0dfe5"/>
+<text x="236.0" y="343" fill="#087b61" font-family="&#x27;Cascadia Code&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" font-size="19" text-anchor="middle">C++</text>
+<rect x="294" y="315" width="176" height="43" rx="10" fill="#e1f3ec" stroke="#d0dfe5"/>
+<text x="382.0" y="343" fill="#087b61" font-family="&#x27;Cascadia Code&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" font-size="19" text-anchor="middle">PostgreSQL</text>
+<path d="M767 138 V337" stroke="#d0dfe5"/>
+<rect x="819" y="139" width="405" height="179" rx="14" fill="#ffffff" stroke="#d0dfe5"/>
+<path d="M819 180 H1224" stroke="#d0dfe5"/>
+<circle cx="840" cy="160" r="4" fill="#087b61"/>
+<circle cx="855" cy="160" r="4" fill="#536c7a" opacity=".5"/>
+<circle cx="870" cy="160" r="4" fill="#536c7a" opacity=".25"/>
+<text x="1203" y="165" fill="#536c7a" font-family="&#x27;Cascadia Code&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" font-size="13" text-anchor="end">learning.cpp</text>
+<text x="843" y="214" fill="#31699a" font-family="&#x27;Cascadia Code&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" font-size="23" >while (learning) {</text>
+<text x="868" y="249" fill="#087b61" font-family="&#x27;Cascadia Code&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" font-size="23" >build();</text>
+<text x="868" y="282" fill="#355468" font-family="&#x27;Cascadia Code&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" font-size="23" >improve();</text>
+<text x="843" y="307" fill="#31699a" font-family="&#x27;Cascadia Code&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" font-size="20" >}</text>
+<text x="1021" y="356" fill="#536c7a" font-family="&#x27;Cascadia Code&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" font-size="16" text-anchor="middle">commit → learn → repeat</text>
+</g>
+<rect x="1" y="1" width="1278" height="418" rx="24" fill="none" stroke="#d0dfe5" stroke-width="2"/>
+</svg>
