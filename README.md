@@ -15,7 +15,8 @@
 ### Backend стек
 
 - **Python backend:** FastAPI, Pydantic, SQLAlchemy, Alembic
-- **Базы данных:** PostgreSQL, MongoDB, Redis, сырой SQL
+- **Тестирование:** pytest
+- **Базы данных и инструменты:** PostgreSQL, MongoDB, Redis, сырой SQL, DBeaver
 - **Инфраструктура:** Docker, RabbitMQ
 - **Дополнительно:** изучал основы Golang
 
@@ -57,4 +58,3 @@
     </td>
   </tr>
 </table>
-
